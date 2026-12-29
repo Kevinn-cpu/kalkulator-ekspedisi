@@ -13,7 +13,7 @@ func main() {
 	tarifPerKm = 1500 // Tarif jarak Rp1.500 per km
 
 	for ulang == "y" || ulang == "Y" {
-		fmt.Println("\n=== KALKULATOR ONGKOS KIRIM PAKET ===")
+		fmt.Println("\n=== KALKULATOR TARIF EKSPEDISI ===")
 		fmt.Println("1. Lihat Daftar Tarif")
 		fmt.Println("2. Hitung Ongkir Paket")
 		fmt.Println("3. Keluar")
