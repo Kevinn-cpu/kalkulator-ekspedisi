@@ -11,7 +11,7 @@ algoritma
     tarifPerKm <- 1500
 
     while (ulang == "y" OR ulang == "Y") do
-        output("=== KALKULATOR ONGKOS KIRIM PAKET ===")
+        output("=== KALKULATOR ONGKOS TARIF EKSPEDISI ===")
         output("1. Lihat Daftar Tarif")
         output("2. Hitung Ongkir Paket")
         output("3. Keluar")
